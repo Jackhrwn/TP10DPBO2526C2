@@ -1,0 +1,53 @@
+<!-- Kartu hero hijau: sapaan dan tombol aksi utama -->
+<section class="hero">
+    <h2>Semua akses ada disini</h2>
+    <p>Kelola menu, pelanggan, kategori, dan pesanan caffe dalam satu tempat.</p>
+    <div class="btn-row">
+        <a class="btn btn-red" href="index.php?entity=pesanan&amp;action=create">Order sekarang</a>
+        <a class="btn btn-cream" href="index.php?entity=menu">Lihat menu</a>
+        <a class="btn btn-cream" href="index.php?entity=pelanggan">Pelanggan</a>
+    </div>
+</section>
+
+<!-- Judul bagian pilihan cepat -->
+<p class="section-label">Pilihan cepat</p>
+
+<!-- Daftar pintasan ke tiap tabel -->
+<section class="card quick-list">
+    <!-- Pintasan Kategori -->
+    <div class="quick-item">
+        <div class="icon-box">🏷️</div>
+        <div class="quick-text">
+            <h3>Kategori</h3>
+            <p>{{jml_kategori}} kategori menu terdaftar.</p>
+        </div>
+        <a class="btn btn-red btn-sm" href="index.php?entity=kategori">Buka</a>
+    </div>
+    <!-- Pintasan Menu -->
+    <div class="quick-item">
+        <div class="icon-box">☕</div>
+        <div class="quick-text">
+            <h3>Menu</h3>
+            <p>{{jml_menu}} menu siap disajikan.</p>
+        </div>
+        <a class="btn btn-red btn-sm" href="index.php?entity=menu">Buka</a>
+    </div>
+    <!-- Pintasan Pelanggan -->
+    <div class="quick-item">
+        <div class="icon-box">👤</div>
+        <div class="quick-text">
+            <h3>Pelanggan</h3>
+            <p>{{jml_pelanggan}} pelanggan tercatat.</p>
+        </div>
+        <a class="btn btn-red btn-sm" href="index.php?entity=pelanggan">Buka</a>
+    </div>
+    <!-- Pintasan Pesanan -->
+    <div class="quick-item">
+        <div class="icon-box">🧾</div>
+        <div class="quick-text">
+            <h3>Pesanan</h3>
+            <p>{{jml_pesanan}} pesanan masuk.</p>
+        </div>
+        <a class="btn btn-red btn-sm" href="index.php?entity=pesanan">Buka</a>
+    </div>
+</section>
