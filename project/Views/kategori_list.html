@@ -1,0 +1,41 @@
+<!-- Kepala halaman: judul dan tombol tambah -->
+<div class="page-head">
+    <div>
+        <p class="section-label">Data master</p>
+        <h2>Kategori Menu</h2>
+    </div>
+    <a class="btn btn-red" href="index.php?entity=kategori&amp;action=create">+ Tambah</a>
+</div>
+
+<!-- Kartu tabel -->
+<div class="card table-wrap">
+    <table>
+        <!-- Judul kolom -->
+        <thead>
+            <tr><th>ID</th><th>Nama Kategori</th><th>Deskripsi</th><th>Aksi</th></tr>
+        </thead>
+        <tbody>
+<!-- BEGIN:rows -->
+            <!-- Satu baris data (diulang oleh ViewModel) -->
+            <tr>
+                <td data-label="ID">{{id}}</td>
+                <td data-label="Nama Kategori">{{nama_kategori}}</td>
+                <td data-label="Deskripsi">{{deskripsi}}</td>
+                <td data-label="Aksi">
+                    <div class="actions">
+                        <!-- Tombol edit -->
+                        <a class="btn btn-green btn-sm" href="index.php?entity=kategori&amp;action=edit&amp;id={{id}}">Edit</a>
+                        <!-- Tombol hapus (POST + konfirmasi) -->
+                        <form method="post" action="index.php?entity=kategori&amp;action=delete" onsubmit="return confirm('Hapus kategori ini? Menu terkait ikut terhapus.');">
+                            <input type="hidden" name="id" value="{{id}}">
+                            <button class="btn btn-danger btn-sm" type="submit">Hapus</button>
+                        </form>
+                    </div>
+                </td>
+            </tr>
+<!-- END:rows -->
+        </tbody>
+    </table>
+    <!-- Pesan jika data kosong -->
+    <p class="empty">{{empty_msg}}</p>
+</div>
