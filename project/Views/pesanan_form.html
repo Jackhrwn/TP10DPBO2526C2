@@ -1,0 +1,50 @@
+<!-- Kepala halaman form -->
+<div class="page-head">
+    <div>
+        <p class="section-label">{{mode}}</p>
+        <h2>{{judul_form}}</h2>
+    </div>
+</div>
+
+<!-- Kartu form -->
+<div class="card form-card">
+    <!-- Pesan error (disembunyikan otomatis jika kosong) -->
+    <div class="alert">{{pesan_error}}</div>
+    <form method="post" action="{{action_url}}">
+        <!-- ID tersembunyi untuk proses update -->
+        <input type="hidden" name="id" value="{{id}}">
+        <!-- Dropdown pelanggan (foreign key) -->
+        <div class="form-group">
+            <label for="id_pelanggan">Pelanggan</label>
+            <select id="id_pelanggan" name="id_pelanggan" required>
+                <option value="">-- Pilih pelanggan --</option>
+                {{opsi_pelanggan}}
+            </select>
+        </div>
+        <!-- Dropdown menu (foreign key) -->
+        <div class="form-group">
+            <label for="id_menu">Menu</label>
+            <select id="id_menu" name="id_menu" required>
+                <option value="">-- Pilih menu --</option>
+                {{opsi_menu}}
+            </select>
+        </div>
+        <!-- Input jumlah -->
+        <div class="form-group">
+            <label for="jumlah">Jumlah</label>
+            <input type="number" id="jumlah" name="jumlah" value="{{jumlah}}" min="1" required>
+        </div>
+        <!-- Dropdown status -->
+        <div class="form-group">
+            <label for="status">Status</label>
+            <select id="status" name="status" required>
+                {{opsi_status}}
+            </select>
+        </div>
+        <!-- Tombol aksi -->
+        <div class="form-actions">
+            <button class="btn btn-red" type="submit">Simpan</button>
+            <a class="btn btn-cream" href="index.php?entity=pesanan">Batal</a>
+        </div>
+    </form>
+</div>
