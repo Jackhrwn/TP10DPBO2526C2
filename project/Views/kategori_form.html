@@ -1,0 +1,32 @@
+<!-- Kepala halaman form -->
+<div class="page-head">
+    <div>
+        <p class="section-label">{{mode}}</p>
+        <h2>{{judul_form}}</h2>
+    </div>
+</div>
+
+<!-- Kartu form -->
+<div class="card form-card">
+    <!-- Pesan error (disembunyikan otomatis jika kosong) -->
+    <div class="alert">{{pesan_error}}</div>
+    <form method="post" action="{{action_url}}">
+        <!-- ID tersembunyi untuk proses update -->
+        <input type="hidden" name="id" value="{{id}}">
+        <!-- Input nama kategori -->
+        <div class="form-group">
+            <label for="nama_kategori">Nama Kategori</label>
+            <input type="text" id="nama_kategori" name="nama_kategori" value="{{nama_kategori}}" maxlength="100" required>
+        </div>
+        <!-- Input deskripsi -->
+        <div class="form-group">
+            <label for="deskripsi">Deskripsi</label>
+            <input type="text" id="deskripsi" name="deskripsi" value="{{deskripsi}}" maxlength="150" required>
+        </div>
+        <!-- Tombol aksi -->
+        <div class="form-actions">
+            <button class="btn btn-red" type="submit">Simpan</button>
+            <a class="btn btn-cream" href="index.php?entity=kategori">Batal</a>
+        </div>
+    </form>
+</div>
