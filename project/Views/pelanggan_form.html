@@ -1,0 +1,32 @@
+<!-- Kepala halaman form -->
+<div class="page-head">
+    <div>
+        <p class="section-label">{{mode}}</p>
+        <h2>{{judul_form}}</h2>
+    </div>
+</div>
+
+<!-- Kartu form -->
+<div class="card form-card">
+    <!-- Pesan error (disembunyikan otomatis jika kosong) -->
+    <div class="alert">{{pesan_error}}</div>
+    <form method="post" action="{{action_url}}">
+        <!-- ID tersembunyi untuk proses update -->
+        <input type="hidden" name="id" value="{{id}}">
+        <!-- Input nama pelanggan -->
+        <div class="form-group">
+            <label for="nama_pelanggan">Nama Pelanggan</label>
+            <input type="text" id="nama_pelanggan" name="nama_pelanggan" value="{{nama_pelanggan}}" maxlength="100" required>
+        </div>
+        <!-- Input kontak -->
+        <div class="form-group">
+            <label for="kontak">Kontak</label>
+            <input type="text" id="kontak" name="kontak" value="{{kontak}}" maxlength="50" required>
+        </div>
+        <!-- Tombol aksi -->
+        <div class="form-actions">
+            <button class="btn btn-red" type="submit">Simpan</button>
+            <a class="btn btn-cream" href="index.php?entity=pelanggan">Batal</a>
+        </div>
+    </form>
+</div>
